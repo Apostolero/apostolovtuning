@@ -103,10 +103,10 @@ Apostolov Tuning е специализиран център в Бургас и �
   - Компютри: Bosch EDC15C7, EDC16C39, EDC17C08, EDC17CP14, EDC17C53, EDC17C57, MD1CS012, ME17.9.11/21, MED17.9.8, MG1; Delphi DCM3.7AP, DCM6.2AP, MT38, MT86; Kefico / Bosch CPGDSH / CPEGD; Continental SIM2K (47, 140, 141, 240, 241, 250, 251, 260, 341); Denso.
 - **Honda и Acura:**
   - Двигатели: 1.6 i-DTEC, 2.2 i-CTDI, 2.2 i-DTEC, i-VTEC, VTEC Turbo.
-  - Компютри: Bosch EDC16C31, EDC17CP06, EDC17CP16, EDC17CP50, EDC17C58, MD1; Keihin (SH7058, SH72543, MPC5566, TC1782); Matsushita; Panasonic; Continental; Hitachi.
+  - Компютри: Bosch EDC16C7, EDC16C31, EDC17CP06, EDC17CP16, EDC17CP50, EDC17C58, MD1; Keihin (SH7058, SH72543, MPC5566, TC1782); Matsushita; Panasonic; Continental; Hitachi.
 - **Mazda, Mitsubishi, Nissan, Infiniti, Subaru, Suzuki, Isuzu:**
-  - Двигатели: Mazda 1.5 / 2.2 SkyActiv-D (SH01), SkyActiv-G, SkyActiv-X; Mitsubishi 1.8 / 2.2 / 2.4 / 2.5 / 3.2 DI-D (4N13, 4N14, 4N15, 4D56, 4M41); Nissan 1.5 / 1.6 / 2.0 / 2.3 / 2.5 / 3.0 dCi, VQ/VR бензини; Subaru 2.0D Boxer, EJ20/25, FA/FB; Isuzu D-Max / N-Series 1.9 / 2.5 / 3.0 Ddi (RZ4E, 4JK1, 4JJ1).
-  - Компютри: Denso (SH7055, SH7058, SH7059, SH7253x, SkyActiv, Crypto), Mitsubishi Melco (E6T0, E6T7, E6T8, MH72xx/81xx/8115), Hitachi (SH705x, SH72533, BED4xx/5xx), Transtron, Bosch EDC16/EDC17/MD1, Continental SID305/307/309/310/321.
+  - Двигатели: Mazda 1.5 / 2.2 SkyActiv-D (SH01), SkyActiv-G, SkyActiv-X; Mitsubishi 1.8 / 2.2 / 2.4 / 2.5 / 3.2 DI-D (4N13, 4N14, 4N15, 4D56, 4M41); Nissan X-Trail T31 / Qashqai / Navara / Pathfinder 1.5 / 1.6 / 2.0 / 2.3 / 2.5 / 3.0 dCi (M9R, K9K, YD25), VQ/VR бензини; Subaru 2.0D Boxer, EJ20/25, FA/FB; Isuzu D-Max / N-Series 1.9 / 2.5 / 3.0 Ddi (RZ4E, 4JK1, 4JJ1).
+  - Компютри: Bosch EDC16CP33 (сигурен Full Backup в Bench режим с Magicmotorsport Flex без загуба на кодовете на дюзите), EDC16/EDC17/MD1, Denso (SH7055, SH7058, SH7059, SH7253x, SkyActiv, Crypto), Mitsubishi Melco (E6T0, E6T7, E6T8, MH72xx/81xx/8115), Hitachi (SH705x, SH72533, BED4xx/5xx), Transtron, Continental SID305/307/309/310/321.
 
 ### 5. Китайски Автомобили (Haval, Great Wall, Chery, Geely, MG, Dongfeng, Changan, JAC, BAIC, BYD)
 - **Пълна софтуерна поддръжка за нови и нишови китайски автомобили в Бургас и България:**
